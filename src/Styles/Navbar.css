@@ -1,0 +1,431 @@
+ /* MAIN NAVBAR BACKGROUND
+
+ .main-container {
+   background: grey;
+   border-bottom: 1px solid rgba(212, 175, 106, 0.35);
+   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+   width: 100%;
+ }
+
+  NAVBAR LAYOUT 
+
+ .nav-container {
+   width: 95%;
+   max-width: 1200px;
+   min-height: 78px;
+   padding: 12px 0;
+   display: flex;
+   margin: auto;
+   justify-content: space-between;
+   align-items: center;
+   box-sizing: border-box;
+ }
+
+  WEBSITE NAME 
+
+ .nav-container h1 {
+   color: #D4AF6A;
+   font-family: Georgia, 'Times New Roman', serif;
+   font-size: 25px;
+   font-weight: 700;
+   letter-spacing: 0;
+   margin: 0;
+   white-space: nowrap;
+ }
+
+ NAVIGATION LINKS 
+
+ .nav-link {
+   display: flex;
+   align-items: center;
+   gap: 18px;
+ }
+
+ .nav-link ul {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+ }
+
+ LINKS 
+
+ .links {
+   text-decoration: none;
+   color: #F5F2EC;
+   font-family: Georgia, 'Times New Roman', serif;
+   font-size: 16px;
+   font-weight: 500;
+   padding: 8px 10px;
+   border-radius: 6px;
+   transition: all 0.3s ease;
+ }
+
+  HOVER 
+
+ .links:hover {
+   background: rgba(212, 175, 106, 0.12);
+   color: #D4AF6A;
+ }
+
+  ACTIVE LINK 
+
+ .links.active {
+   color: #D4AF6A;
+   background: rgba(212, 175, 106, 0.12);
+ }
+
+  PROFILE AND LOGOUT CONTAINER 
+
+ .nav-actions {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+ }
+
+  PROFILE BUTTON 
+
+ .profile-button {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 8px;
+
+   width: auto;
+   height: auto;
+
+   border: 1px solid rgba(212, 175, 106, 0.3);
+   background: #1B1B1F;
+   border-radius: 999px;
+
+   padding: 5px 12px 5px 6px;
+ }
+
+ .profile-button:hover {
+   background: rgba(255, 255, 255, 0.12);
+ }
+
+  PROFILE FIRST LETTER 
+
+ .profile-button .profile-avatar {
+   width: 34px;
+   height: 34px;
+   min-width: 34px;
+   min-height: 34px;
+
+   border-radius: 50%;
+   margin: 0;
+
+   display: flex;
+   align-items: center;
+   justify-content: center;
+
+   background: linear-gradient(135deg, #E8C98A, #B88A45);
+
+   color: #111113;
+
+   font-family: Georgia, 'Times New Roman', serif;
+   font-weight: 600;
+   font-size: 15px;
+ }
+
+  PROFILE NAME 
+
+ .profile-name {
+   color: #F5F2EC;
+   font-family: Georgia, 'Times New Roman', serif;
+
+   font-size: 14px;
+   font-weight: 500;
+
+   white-space: nowrap;
+ }
+
+ LOGOUT BUTTON
+
+ .logout-link {
+   display: inline-block;
+
+   background: #D4AF6A;
+   color: #111113;
+
+   border: 1px solid #D4AF6A;
+   border-radius: 6px;
+
+   font-family: Georgia, 'Times New Roman', serif;
+   font-size: 13px;
+   font-weight: 600;
+
+   padding: 8px 16px;
+
+   text-decoration: none;
+   cursor: pointer;
+
+   transition: all 0.3s ease;
+ }
+
+ .links.logout-link.active {
+   background: #D4AF6A;
+   color: #111113;
+   border-color: #D4AF6A;
+ }
+
+ LOGOUT HOVER
+
+ .logout-link:hover {
+   background: #E8C98A;
+   color: #111113;
+   border-color: #E8C98A;
+
+   transform: translateY(-2px);
+
+   box-shadow: 0 5px 15px rgba(212, 175, 106, 0.2);
+ }
+
+ TABLET RESPONSIVE
+
+ @media(max-width: 1100px) {
+
+   .nav-container {
+     width: 100%;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 15px;
+   }
+
+   .nav-link {
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 8px;
+   }
+
+ }
+
+Hotel Logo
+.hotel-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+    width: auto;
+    overflow: hidden;
+}
+
+.hotel-logo img {
+    width: 150px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+    border-radius: 8px;
+}
+
+Hover Effect
+.hotel-logo img:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+Responsive
+@media (max-width: 768px) {
+    .hotel-logo img {
+        width: 120px;
+        height: 55px;
+    }
+}
+
+ MOBILE RESPONSIVE
+
+ @media(max-width: 600px) {
+
+   .nav-container {
+     justify-content: center;
+     gap: 12px;
+   }
+
+   .nav-container h1 {
+     font-size: 21px;
+   }
+
+   .nav-link {
+     justify-content: center;
+     gap: 5px;
+   }
+
+   .nav-actions {
+     justify-content: center;
+     flex-wrap: wrap;
+   }
+
+   .links {
+     font-size: 12px;
+     padding: 6px 7px;
+   }
+
+   .profile-button .profile-avatar {
+     width: 27px;
+     height: 27px;
+     min-width: 27px;
+     min-height: 27px;
+     font-size: 12px;
+   }
+
+   .profile-name {
+     font-size: 12px;
+   }
+
+   .logout-link {
+     font-size: 12px;
+     padding: 7px 12px;
+   }
+
+ } */
+.main-container {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-light);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+}
+
+.nav-container {
+  width: 92%;
+  max-width: 1240px;
+  min-height: 76px;
+  margin: 0 auto;
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.hotel-logo {
+  display: flex;
+  align-items: center;
+}
+
+.hotel-logo img {
+  width: 135px;
+  height: 54px;
+  object-fit: contain;
+  border-radius: 8px;
+  transition: transform var(--transition);
+}
+
+.hotel-logo img:hover {
+  transform: scale(1.04);
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link ul {
+  list-style: none;
+}
+
+.links {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 999px;
+  transition: all var(--transition);
+}
+
+.links:hover {
+  color: var(--primary);
+  background: rgba(15, 118, 110, 0.08);
+}
+
+.links.active {
+  color: var(--primary);
+  background: rgba(15, 118, 110, 0.12);
+  font-weight: 600;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--border-light);
+  border-radius: 999px;
+  padding: 5px 14px 5px 5px;
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+
+.profile-button:hover {
+  border-color: var(--primary);
+}
+
+.profile-button .profile-avatar {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  min-height: 34px;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary), #14b8a6);
+  color: #ffffff;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  box-shadow: none;
+}
+
+.profile-name {
+  color: var(--text-main);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.logout-link {
+  background: var(--primary);
+  color: #ffffff;
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 18px;
+  transition: all var(--transition);
+}
+
+.logout-link:hover,
+.links.logout-link.active {
+  background: var(--primary-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(15, 118, 110, 0.25);
+}
+
+@media (max-width: 1024px) {
+  .nav-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 14px 0;
+  }
+  .nav-link {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

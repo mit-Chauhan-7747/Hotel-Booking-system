@@ -1,0 +1,73 @@
+{
+  "rooms": [
+    {
+      "id": "2",
+      "name": "Royal Heritage Suite",
+      "type": "Suite",
+      "price": 8500,
+      "capacity": 4,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+      "description": "Spacious living lounge, bathtub, city panorama, and 24/7 butler service."
+    },
+    {
+      "id": "4",
+      "name": "Poolside Family Villa",
+      "type": "Villa",
+      "price": 12000,
+      "capacity": 6,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d",
+      "description": "Private plunge pool, two bedrooms, patio dining, and airport transfer."
+    }
+  ],
+  "bookings": [
+    {
+      "roomId": null,
+      "roomName": "Deluxe Ocean View",
+      "roomType": "Deluxe",
+      "userEmail": "raj@gmail.come",
+      "userName": "raj",
+      "checkIn": "2026-12-04",
+      "checkOut": "2026-12-05",
+      "nights": 1,
+      "guests": 1,
+      "totalPrice": 4500,
+      "status": "Cancelled",
+      "createdAt": "2026-12-04",
+      "id": "Ta6s-NbYHUM"
+    },
+    {
+      "roomId": "2",
+      "roomName": "Royal Heritage Suite",
+      "roomType": "Suite",
+      "userEmail": "raj@gmail.come",
+      "userName": "raj",
+      "checkIn": "2026-12-04",
+      "checkOut": "2026-12-05",
+      "nights": 1,
+      "guests": 1,
+      "totalPrice": 8500,
+      "status": "Checked-Out",
+      "createdAt": "2026-12-04",
+      "id": "TF1DFS_GMP0"
+    },
+    {
+      "roomId": "4",
+      "roomName": "Poolside Family Villa",
+      "roomType": "Villa",
+      "userEmail": "ram@gmail.com",
+      "userName": "Ram",
+      "checkIn": "2026-12-04",
+      "checkOut": "2026-12-25",
+      "nights": 21,
+      "guests": 6,
+      "totalPrice": 252000,
+      "status": "Checked-In",
+      "createdAt": "2026-12-04",
+      "id": "rI5BIWxL-cU"
+    }
+  ],
+  "messages": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
